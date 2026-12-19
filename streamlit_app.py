@@ -2,7 +2,7 @@ import random
 import streamlit as st
 
 st.set_page_config(
-    page_title="A Little New Year Surprise",
+    page_title="New Year Surprise",
     page_icon="✨",
     layout="centered",
 )
@@ -92,14 +92,13 @@ st.markdown("""
 
 st.markdown("""
 <div class="hero">
-  <div style="font-size:3rem">✦　✨　✦</div>
   <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
   <p>You have received a message.</p>
+  st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
 </div>
 """, unsafe_allow_html=True)
 
-st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
 
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
