@@ -93,13 +93,12 @@ st.markdown("""
 st.markdown("""
 <div class="hero">
   <div style="font-size:3rem">✦　✨　✦</div>
-  <div class="eyebrow">A little something for you</div>
+  <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
   <p>Someone have a wish.</p>
-  st.image("https://cliply.co/clip/free-fireworks/#")
 </div>
 """, unsafe_allow_html=True)
-
+st.image("https://cliply.co/clip/free-fireworks/#")
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
 if "message" not in st.session_state:
