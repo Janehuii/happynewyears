@@ -99,10 +99,9 @@ st.markdown("""
   <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
   <p>You have received a message.</p>
-  st.button("✨ Open your surprise ✨")
 </div>
 """, unsafe_allow_html=True)
-
+st.button("✨ Open your surprise ✨")
 
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
