@@ -94,7 +94,7 @@ st.markdown("""
   <p>You have received a message.</p>
 </div>
 """, unsafe_allow_html=True)
-
+st.button("Centered Button")
 
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
