@@ -123,10 +123,10 @@ if not st.session_state.revealed:
             use_container_width=True
         )
     with center_col:
-    st.image(
+        st.image(
         "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif",
         use_container_width=True
-    )
+        )
     
     if clicked:
         messages = [
