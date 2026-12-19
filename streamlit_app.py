@@ -1,138 +1,35 @@
-import random
-import streamlit as st
-
-st.set_page_config(
-    page_title="New Year Surprise",
-    page_icon="✨",
-    layout="centered",
-)
-
-st.markdown("""
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
-
-.stApp {
-    background:
-      radial-gradient(circle at 15% 15%, rgba(255,211,120,.16), transparent 25%),
-      radial-gradient(circle at 85% 75%, rgba(144,164,255,.18), transparent 30%),
-      linear-gradient(145deg, #090f25, #17264b 58%, #10172f);
-    color: #fff;
-}
-.block-container { max-width: 760px; padding-top: 5vh; }
-.hero {
-    text-align: center;
-    padding: 2.4rem 1.3rem 1.6rem;
-}
-.eyebrow {
-    color: #f4d58b;
-    font-family: 'DM Sans', sans-serif;
-    letter-spacing: .22em;
-    text-transform: uppercase;
-    font-size: .75rem;
-}
-.hero h1 {
-    color: #fff8e8;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2.8rem, 8vw, 5rem);
-    line-height: 1.08;
-    margin: .8rem 0;
-}
-.hero p {
-    color: #d9e0f4;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.05rem;
-}
-/* Center the button container */
-div[data-testid="stButton"] {
-    width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-}
-
-/* Center the actual button */
-div[data-testid="stButton"] button {
-    width: 320px !important;
-    max-width: 90% !important;
-    margin: 1rem auto !important;
-    display: block !important;
-    min-height: 3.5rem;
-    border: 1px solid #ffe2a0;
-    border-radius: 999px;
-    background: linear-gradient(100deg, #f3d18a, #fff0c7);
-    color: #18213e;
-    font-size: 1.05rem;
-    font-weight: 700;
-}
-.surprise {
-    margin: 1.5rem auto 0;
-    padding: 2rem 1.6rem;
-    border: 1px solid rgba(255,225,165,.65);
-    border-radius: 24px;
-    background: linear-gradient(145deg, rgba(255,255,255,.13), rgba(255,255,255,.06));
-    text-align: center;
-    box-shadow: 0 16px 50px rgba(0,0,0,.25);
-    animation: appear .8s ease-out;
-}
-.surprise h2 {
-    color: #ffe6aa;
-    font-family: 'Playfair Display', serif;
-    font-size: 2rem;
-}
-.surprise p {
-    color: #fff9ed;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.12rem;
-    line-height: 1.8;
-}
-@keyframes appear {
-    from { opacity: 0; transform: translateY(18px) scale(.97); }
-    to { opacity: 1; transform: translateY(0) scale(1); }
-}
-.footer {
-    text-align: center;
-    color: #aebbd9;
-    font-size: .8rem;
-    margin-top: 2rem;
-}
-</style>
-""", unsafe_allow_html=True)
-
-st.markdown("""
-<div class="hero">
-  <div class="eyebrow">Happy New Year</div>
-  <h1>As 2027 begins...</h1>
-  <p>You have received a message.</p>
-</div>
-""", unsafe_allow_html=True)
-
-if "revealed" not in st.session_state:
-    st.session_state.revealed = False
-if "message" not in st.session_state:
-    st.session_state.message = None
 
 if not st.session_state.revealed:
-    _, center_col, _ = st.columns([1, 2, 1])
 
-with center_col:
-    clicked = st.button(
-        "✨ Open your surprise ✨",
-        use_container_width=True
-    )
+    # Create a centered button
+    left_col, center_col, right_col = st.columns([1, 2, 1])
 
-if clicked:
+    with center_col:
+        clicked = st.button(
+            "✨ Open your surprise ✨",
+            use_container_width=True
+        )
+
+    if clicked:
         messages = [
             ("A fresh start 🌅", "May this new year give you the courage to begin again, the strength to keep going, and beautiful reasons to smile along the way."),
+
             ("A little reminder 💛", "You made it through every day that brought you here. Be proud of how far you've come. Your next chapter can be wonderful."),
+
             ("Your wish for the year 🌟", "May good things find you, kind people stay beside you, and unexpected opportunities lead you somewhere amazing."),
+
             ("A year of magic 🎆", "May your days be brighter, your worries lighter, and your heart fuller. Here's to new memories and happy surprises!"),
         ]
+
         st.session_state.message = random.choice(messages)
         st.session_state.revealed = True
         st.rerun()
+
 else:
     st.balloons()
+
     heading, message = st.session_state.message
+
     st.markdown(f"""
     <div class="surprise">
       <div style="font-size:3rem">🎆 ✨ 🥂 ✨ 🎆</div>
@@ -140,9 +37,8 @@ else:
       <h3 style="color:#fff;font-family:'Playfair Display',serif">{heading}</h3>
       <p>{message}</p>
       <div style="font-size:2rem;margin-top:1rem">💫 ⭐ 💫</div>
-      <p style="font-size:1.2rem;font-weight:700;color:#ffe6aa">Wishing you a beautiful year ahead.</p>
+      <p style="font-size:1.2rem;font-weight:700;color:#ffe6aa">
+        Wishing you a beautiful year ahead.
+      </p>
     </div>
     """, unsafe_allow_html=True)
-
-
-st.markdown('<div class="footer"> @2027 ✨</div>', unsafe_allow_html=True)
