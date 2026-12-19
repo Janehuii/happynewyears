@@ -12,11 +12,19 @@ st.markdown("""
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 .stApp {
-    background:
-      radial-gradient(circle at 15% 15%, rgba(255,211,120,.16), transparent 25%),
-      radial-gradient(circle at 85% 75%, rgba(144,164,255,.18), transparent 30%),
-      linear-gradient(145deg, #090f25, #17264b 58%, #10172f);
-    color: #fff;
+    background-image:
+        linear-gradient(
+            rgba(9, 15, 37, 0.35),
+            rgba(9, 15, 37, 0.55)
+        ),
+        url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #090f25;
+    color: white;
 }
 .block-container { max-width: 760px; padding-top: 5vh; }
 .hero {
@@ -97,21 +105,7 @@ div[data-testid="stButton"] button {
 }
 </style>
 """, unsafe_allow_html=True)
-/* Animated GIF background */
-.stApp {
-    background-image:
-        linear-gradient(
-            rgba(9, 15, 37, 0.35),
-            rgba(9, 15, 37, 0.55)
-        ),
-        url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif");
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-color: #090f25;
-}
 st.markdown("""
 <div class="hero">
   <div class="eyebrow">Happy New Year</div>
