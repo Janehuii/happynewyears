@@ -105,7 +105,7 @@ st.markdown("""
   <p>You have received a message.</p>
 </div>
 """, unsafe_allow_html=True)
-st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif")
+
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
 if "message" not in st.session_state:
@@ -122,7 +122,7 @@ if not st.session_state.revealed:
             "✨ Open your surprise ✨",
             use_container_width=True
         )
-
+    st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif")
     if clicked:
         messages = [
             ("A fresh start 🌅", "May this new year give you the courage to begin again, the strength to keep going, and beautiful reasons to smile along the way."),
