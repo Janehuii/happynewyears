@@ -95,10 +95,12 @@ st.markdown("""
   <div style="font-size:3rem">✦　✨　✦</div>
   <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
-  <p>Someone have a wish.</p>
+  <p>You have received a message.</p>
 </div>
 """, unsafe_allow_html=True)
-st.image("https://cliply.co/clip/free-fireworks/#")
+
+st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
+
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
 if "message" not in st.session_state:
