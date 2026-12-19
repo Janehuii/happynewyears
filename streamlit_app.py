@@ -43,15 +43,15 @@ st.markdown("""
     font-size: 1.05rem;
 }
 div[data-testid="stButton"] {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
 
-div[data-testid="stButton"] button {
+div[data-testid="stButton"] > button {
     width: 320px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    max-width: 90% !important;
+    margin: 0 auto !important;
 }
 .surprise {
     margin: 1.5rem auto 0;
