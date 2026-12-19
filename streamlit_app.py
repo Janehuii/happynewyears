@@ -137,7 +137,7 @@ if not st.session_state.revealed:
         st.session_state.message = random.choice(messages)
         st.session_state.revealed = True
         st.rerun()
-
+st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif")
 else:
 
     # Display surprise after clicking
@@ -149,7 +149,6 @@ else:
 
         st.markdown(f"""
         <div class="surprise">
-          <div style="font-size:3rem">🎆 ✨ 🥂 ✨ 🎆</div>
           <h2>Happy New Year!</h2>
           <h3 style="color:#fff;font-family:'Playfair Display',serif">
               {heading}
