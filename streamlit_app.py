@@ -95,7 +95,6 @@ st.markdown("""
   <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
   <p>You have received a message.</p>
-  st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
 </div>
 """, unsafe_allow_html=True)
 
@@ -113,6 +112,7 @@ if not st.session_state.revealed:
             ("Your wish for the year 🌟", "May good things find you, kind people stay beside you, and unexpected opportunities lead you somewhere amazing."),
             ("A year of magic 🎆", "May your days be brighter, your worries lighter, and your heart fuller. Here's to new memories and happy surprises!"),
         ]
+        st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
         st.session_state.message = random.choice(messages)
         st.session_state.revealed = True
         st.rerun()
@@ -129,9 +129,6 @@ else:
       <p style="font-size:1.2rem;font-weight:700;color:#ffe6aa">Wishing you a beautiful year ahead.</p>
     </div>
     """, unsafe_allow_html=True)
-    if st.button("Open another little surprise"):
-        st.session_state.message = None
-        st.session_state.revealed = False
-        st.rerun()
+
 
 st.markdown('<div class="footer">Made with a little sparkle and lots of good wishes ✨</div>', unsafe_allow_html=True)
