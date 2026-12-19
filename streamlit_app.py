@@ -94,9 +94,9 @@ st.markdown("""
 <div class="hero">
   <div style="font-size:3rem">✦　✨　✦</div>
   <div class="eyebrow">A little something for you</div>
-  <h1>Before the year begins...</h1>
-  <p>Someone has a little wish waiting just for you.</p>
-  <div style="font-size:1.5rem;margin-top:1.5rem">🎇　⭐　🎆</div>
+  <h1>As 2027 begins...</h1>
+  <p>Someone have a wish.</p>
+  st.image("https://cliply.co/clip/free-fireworks/#")
 </div>
 """, unsafe_allow_html=True)
 
