@@ -17,7 +17,7 @@ st.markdown("""
             rgba(9, 15, 37, 0.35),
             rgba(9, 15, 37, 0.55)
         ),
-        url("https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eXNwYjBkZWFnY2lvOHduanh3MGlpdnp2bDg3YzByaXByYmUyejA3YiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/eh0Vhx2FIvec1pC02i/giphy.gif");
+        url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif");
 
     background-size: cover;
     background-position: center;
