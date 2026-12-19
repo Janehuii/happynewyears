@@ -127,7 +127,7 @@ if not st.session_state.revealed:
 
     with center_col:
         clicked = st.button(
-            "✨ Open your surprise ✨",
+            "✨ Open your message ✨",
             use_container_width=True
         )
 
