@@ -133,11 +133,11 @@ if not st.session_state.revealed:
 
             ("A year of magic 🎆", "May your days be brighter, your worries lighter, and your heart fuller. Here's to new memories and happy surprises!")
         ]
-
+        st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif")
         st.session_state.message = random.choice(messages)
         st.session_state.revealed = True
         st.rerun()
-st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif")
+
 else:
 
     # Display surprise after clicking
