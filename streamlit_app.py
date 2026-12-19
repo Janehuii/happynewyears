@@ -117,7 +117,6 @@ if not st.session_state.revealed:
         st.rerun()
 else:
     st.balloons()
-    st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
     heading, message = st.session_state.message
     st.markdown(f"""
     <div class="surprise">
