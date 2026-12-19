@@ -42,16 +42,23 @@ st.markdown("""
     font-family: 'DM Sans', sans-serif;
     font-size: 1.05rem;
 }
-div[data-testid="stButton"] {
+.stButton {
     display: flex;
     justify-content: center;
     width: 100%;
 }
 
-div[data-testid="stButton"] > button {
-    width: 320px !important;
-    max-width: 90% !important;
-    margin: 0 auto !important;
+.stButton button {
+    min-height: 3.5rem;
+    width: 100%;
+    max-width: 360px;
+    margin: 1rem auto;
+    border: 1px solid #ffe2a0;
+    border-radius: 999px;
+    background: linear-gradient(100deg, #f3d18a, #fff0c7);
+    color: #18213e;
+    font-size: 1.05rem;
+    font-weight: 700;
 }
 .surprise {
     margin: 1.5rem auto 0;
@@ -94,7 +101,7 @@ st.markdown("""
   <p>You have received a message.</p>
 </div>
 """, unsafe_allow_html=True)
-st.button("Centered Button")
+
 
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
