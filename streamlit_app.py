@@ -97,7 +97,21 @@ div[data-testid="stButton"] button {
 }
 </style>
 """, unsafe_allow_html=True)
+/* Animated GIF background */
+.stApp {
+    background-image:
+        linear-gradient(
+            rgba(9, 15, 37, 0.35),
+            rgba(9, 15, 37, 0.55)
+        ),
+        url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif");
 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #090f25;
+}
 st.markdown("""
 <div class="hero">
   <div class="eyebrow">Happy New Year</div>
@@ -122,11 +136,7 @@ if not st.session_state.revealed:
             "✨ Open your surprise ✨",
             use_container_width=True
         )
-    with center_col:
-        st.image(
-        "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/d3R5vSpD0BJp9v4Z4d/giphy.gif",
-        use_container_width=True
-        )
+
     
     if clicked:
         messages = [
