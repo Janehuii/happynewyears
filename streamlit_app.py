@@ -45,7 +45,7 @@ st.markdown("""
 .stButton {
     display: flex;
     justify-content: center;
-    width: 60%;
+    width: 100%;
 }
 
 .stButton button {
@@ -99,6 +99,7 @@ st.markdown("""
   <div class="eyebrow">Happy New Year</div>
   <h1>As 2027 begins...</h1>
   <p>You have received a message.</p>
+  st.button("✨ Open your surprise ✨")
 </div>
 """, unsafe_allow_html=True)
 
