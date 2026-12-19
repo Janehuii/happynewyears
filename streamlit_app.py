@@ -106,13 +106,13 @@ if "message" not in st.session_state:
 
 if not st.session_state.revealed:
     if st.button("✨ Open your surprise ✨"):
+       st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
         messages = [
             ("A fresh start 🌅", "May this new year give you the courage to begin again, the strength to keep going, and beautiful reasons to smile along the way."),
             ("A little reminder 💛", "You made it through every day that brought you here. Be proud of how far you've come. Your next chapter can be wonderful."),
             ("Your wish for the year 🌟", "May good things find you, kind people stay beside you, and unexpected opportunities lead you somewhere amazing."),
             ("A year of magic 🎆", "May your days be brighter, your worries lighter, and your heart fuller. Here's to new memories and happy surprises!"),
         ]
-        st.image("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpiaDVvZ244czk2dmlrcmI3bDZ6OXJuOGx2eDNhamppMmU1MHV4ciZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RkMZLcoCOhCgmrIDHR/giphy.gif")
         st.session_state.message = random.choice(messages)
         st.session_state.revealed = True
         st.rerun()
