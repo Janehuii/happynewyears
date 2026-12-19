@@ -42,23 +42,16 @@ st.markdown("""
     font-family: 'DM Sans', sans-serif;
     font-size: 1.05rem;
 }
-.stButton {
+div[data-testid="stButton"] {
     display: flex;
     justify-content: center;
     width: 100%;
 }
 
-.stButton button {
-    min-height: 3.5rem;
-    width: 100%;
-    max-width: 360px;
-    margin: 1rem auto;
-    border: 1px solid #ffe2a0;
-    border-radius: 999px;
-    background: linear-gradient(100deg, #f3d18a, #fff0c7);
-    color: #18213e;
-    font-size: 1.05rem;
-    font-weight: 700;
+div[data-testid="stButton"] > button {
+    width: 320px !important;
+    max-width: 90% !important;
+    margin: 0 auto !important;
 }
 .surprise {
     margin: 1.5rem auto 0;
