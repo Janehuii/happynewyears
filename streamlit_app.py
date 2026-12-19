@@ -42,17 +42,21 @@ st.markdown("""
     font-family: 'DM Sans', sans-serif;
     font-size: 1.05rem;
 }
-.stButton {
-    display: flex;
-    justify-content: center;
-    width: 100%;
+/* Center the button container */
+div[data-testid="stButton"] {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
 }
 
-.stButton button {
+/* Center the actual button */
+div[data-testid="stButton"] button {
+    width: 320px !important;
+    max-width: 90% !important;
+    margin: 1rem auto !important;
+    display: block !important;
     min-height: 3.5rem;
-    width: 100%;
-    max-width: 360px;
-    margin: 1rem auto;
     border: 1px solid #ffe2a0;
     border-radius: 999px;
     background: linear-gradient(100deg, #f3d18a, #fff0c7);
@@ -101,7 +105,6 @@ st.markdown("""
   <p>You have received a message.</p>
 </div>
 """, unsafe_allow_html=True)
-st.button("✨ Open your surprise ✨")
 
 if "revealed" not in st.session_state:
     st.session_state.revealed = False
@@ -109,7 +112,15 @@ if "message" not in st.session_state:
     st.session_state.message = None
 
 if not st.session_state.revealed:
-    if st.button("✨ Open your surprise ✨"):
+    _, center_col, _ = st.columns([1, 2, 1])
+
+with center_col:
+    clicked = st.button(
+        "✨ Open your surprise ✨",
+        use_container_width=True
+    )
+
+if clicked:
         messages = [
             ("A fresh start 🌅", "May this new year give you the courage to begin again, the strength to keep going, and beautiful reasons to smile along the way."),
             ("A little reminder 💛", "You made it through every day that brought you here. Be proud of how far you've come. Your next chapter can be wonderful."),
