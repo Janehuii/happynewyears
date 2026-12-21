@@ -173,6 +173,6 @@ else:
         """, unsafe_allow_html=True)
 
 st.markdown(
-    '<div class="footer">@2027 ✨</div>',
+    '<div class="footer">@ Qian Hui 2027 ✨</div>',
     unsafe_allow_html=True
 )
