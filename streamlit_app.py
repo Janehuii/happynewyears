@@ -9,7 +9,25 @@ st.set_page_config(
     layout="centered",
 )
 
+components.html(
+    """
+    <audio id="bgmusic" autoplay loop>
+        <source src="YOUR_PIXABAY_MP3_URL" type="audio/mpeg">
+    </audio>
 
+    <script>
+    const audio = document.getElementById("bgmusic");
+
+    audio.play().then(() => {
+        audio.muted = false;
+        audio.volume = 0.8;
+    }).catch(() => {
+        console.log("Browser blocked autoplay.");
+    });
+    </script>
+    """,
+    height=0
+)
 st.markdown(""", unsafe_allow_html=True)
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
