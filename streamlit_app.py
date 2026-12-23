@@ -2,14 +2,6 @@ import random
 import streamlit as st
 import streamlit.components.v1 as components
 
-fireworks_music = "https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
-
-st.audio(
-    fireworks_music,
-    format="audio/mp3",
-    autoplay=True,
-    loop=True
-)
 
 st.set_page_config(
     page_title="New Year Surprise",
@@ -113,14 +105,7 @@ div[data-testid="stButton"] button {
     font-size: .8rem;
     margin-top: 2rem;
 }
-<audio autoplay loop>
-    <source src="https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
-            type="audio/mpeg">
-</audio>
 
-audio {
-    display: none;
-}
 </style>
 """, unsafe_allow_html=True)
 
