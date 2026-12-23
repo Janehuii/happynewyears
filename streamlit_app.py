@@ -9,6 +9,19 @@ st.set_page_config(
     layout="centered",
 )
 
+def play_background_music():
+    music_url = "https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
+
+    components.html(
+        f"""
+        <audio autoplay loop>
+            <source src="{music_url}" type="audio/mpeg">
+        </audio>
+        """,
+        height=0,
+        width=0,
+    )
+    
 st.markdown(""", unsafe_allow_html=True)
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
