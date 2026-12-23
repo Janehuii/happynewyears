@@ -1,13 +1,16 @@
 import random
 import streamlit as st
+import streamlit.components.v1 as components
 
-# New Year Fireworks Background Music
 fireworks_music = "https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
 
-st.audio(
-    fireworks_music,
-    format="audio/mp3",
-    autoplay=True
+components.html(
+    f"""
+    <audio autoplay loop>
+        <source src="{fireworks_music}" type="audio/mpeg">
+    </audio>
+    """,
+    height=0,
 )
 
 st.set_page_config(
