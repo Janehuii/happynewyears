@@ -4,7 +4,7 @@ import streamlit.components.v1 as components
 
 
 st.set_page_config(
-    page_title="New Year Surprise",
+    page_title="New Year",
     page_icon="✨",
     layout="centered",
 )
