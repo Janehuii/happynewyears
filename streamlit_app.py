@@ -161,7 +161,11 @@ else:
         components.html("""
 
             <audio autoplay loop>
-                <source src="https://nsf-m4c-one-fr-09.sf-converter.com/prod-new/download/eyJtZWRpYUlkIjoiZDAyMGhjV0FfV2ciLCJ0aXRsZSI6IkNvbGRwbGF5IC0gQ2xvY2tzIChPZmZpY2lhbCBWaWRlbykiLCJmb3JtYXQiOiJtcDMiLCJxdWFsaXR5IjoiMTkyIiwidGltZXN0YW1wIjoxNzk4MDM0NDQyfQ.2d07dc74a0522681d66643cfc85a48f0"
+                <source src="https://cs1.mp3.pm/download/26750608/RlZYcy9kc2FWWWZsQnUyUmNMRFN6Q0IyTGlsallGTmlqNXNKemNDUHhVWFFGaTgxbkdTY3FaZUl5OWVGbG00aWdqQXc3TGl2OTIxbWRLZDZoSUtLcGViWVJnbzdUQklSdnl1a3N4bURYdE15VDdhQVVVZWx0TGg2Q2g0R1FsWlU/Coldplay_-_Clocks_Peter_Pan_trailer_(mp3.pm).mp3"
+                        type="audio/mpeg">
+            </audio>
+            <audio autoplay loop>
+                <source src="https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
                         type="audio/mpeg">
             </audio>
 
