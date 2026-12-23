@@ -9,8 +9,17 @@ components.html(
     <audio autoplay loop>
         <source src="{fireworks_music}" type="audio/mpeg">
     </audio>
+
+    <script>
+        const audio = document.querySelector("audio");
+        audio.volume = 0.7;
+
+        audio.play().catch(error => {{
+            console.log("Browser blocked autoplay:", error);
+        }});
+    </script>
     """,
-    height=0,
+    height=0
 )
 
 st.set_page_config(
