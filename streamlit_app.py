@@ -17,7 +17,7 @@ st.set_page_config(
     layout="centered",
 )
 
-st.markdown("""
+st.markdown(""", unsafe_allow_html=True)
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
@@ -112,6 +112,14 @@ div[data-testid="stButton"] button {
     color: #aebbd9;
     font-size: .8rem;
     margin-top: 2rem;
+}
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
+            type="audio/mpeg">
+</audio>
+
+audio {
+    display: none;
 }
 </style>
 """, unsafe_allow_html=True)
