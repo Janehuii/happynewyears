@@ -156,7 +156,15 @@ else:
     if st.session_state.message is not None:
 
         st.balloons()
-
+        
+        # Hidden background music with continuous looping
+        components.html("""
+            <audio autoplay loop>
+                <source src="https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
+                        type="audio/mpeg">
+            </audio>
+        """, height=0)
+        
         heading, message = st.session_state.message
 
         st.markdown(f"""
