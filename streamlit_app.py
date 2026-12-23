@@ -177,5 +177,5 @@ else:
 
 st.markdown(
     '<div class="footer">@ Qian Hui 2027 ✨</div>',
-    unsafe_allow_html=True overall app
+    unsafe_allow_html=True 
 )
