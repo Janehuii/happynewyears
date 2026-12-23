@@ -28,6 +28,7 @@ components.html(
     """,
     height=0
 )
+
 st.markdown(""", unsafe_allow_html=True)
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
