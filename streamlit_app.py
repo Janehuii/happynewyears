@@ -8,16 +8,7 @@ st.set_page_config(
     page_icon="✨",
     layout="centered",
 )
-music_url = "https://cdn.pixabay.com/download/audio/2025/10/12/audio_52e2448659.mp3?filename=dragon-studio-fireworks-08-419026.mp3"
 
-components.html(
-    f"""
-    <audio autoplay loop>
-        <source src="{music_url}" type="audio/mpeg">
-    </audio>
-    """,
-    height=0,
-)
 
 st.markdown(""", unsafe_allow_html=True)
 <style>
