@@ -13,6 +13,15 @@ components.html("""
     <source src="https://cs1.mp3.pm/download/3654644/bzFnZzRVaWY0aEdCTVVLSmpObi9tOWJkdnVWMm1mNVdiZFJpVEVtSzREY3M3MDMyRTRkbnVRdXVuYUQ5bG1BemNvSFBzc2tNb2IvQ040YjFLQUNueEtkdllxMGJYMXBBb1VRSHNKNTVsejFWV1A1WTZ3dGpzaHJ1Y1FibGlTaVk/Cold_Play_-_Clock_s_(mp3.pm).mp3"
     type="audio/mpeg">
 </audio>       
+<script>
+    const audio = document.getElementById("bgmusic");
+
+    audio.volume = 0.15;
+
+    audio.play().catch(function(error) {
+        console.log("Autoplay blocked:", error);
+    });
+</script>
 """, height=0)
 
 st.markdown(""",
