@@ -14,7 +14,8 @@ components.html("""
     type="audio/mpeg">
 </audio>       
 """, height=0)
-st.markdown("""
+
+st.markdown(""",
 <style>
 #MainMenu {
     visibility: hidden;
@@ -23,17 +24,6 @@ st.markdown("""
 header[data-testid="stHeader"] {
     display: none !important;
 }
-
-footer {
-    display: none !important;
-}
-
-.stAppDeployButton {
-    display: none !important;
-}
-
-st.markdown(""",
-<style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 .stApp {
